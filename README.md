@@ -4,6 +4,7 @@ A clickable proof of concept for a digital election campaign management and civi
 
 - **Admin Portal:** constituencies, candidates, volunteers, groups, tasks, campaign posts, public feedback, AI insights, reports and settings
 - **Social Media (admin):** create, preview, schedule and track simulated Facebook and Instagram posts (image, carousel, video/Reel, text), with a post library, per-post analytics and comment moderation. Simulation only: nothing is posted to real accounts.
+- **Comment Moderation (admin):** one inbox for all Facebook and Instagram comments, with filters by status, platform, sentiment and post, plus bulk actions with undo, an AI risk indicator and suggested actions (the admin always decides), and full moderation history. Simulated.
 - **Candidate Portal:** feedback from the candidate's microsite, constituency insights and an AI briefing assistant
 - **Volunteer Portal:** a phone-first task list with photo and video updates
 - **Public candidate microsites:** auto-generated pages where residents send feedback without logging in
