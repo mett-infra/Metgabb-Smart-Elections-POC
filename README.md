@@ -3,6 +3,7 @@
 A clickable proof of concept for a digital election campaign management and civic engagement platform. One page (`index.html`) holds four parts:
 
 - **Admin Portal:** constituencies, candidates, volunteers, groups, tasks, campaign posts, public feedback, AI insights, reports and settings
+- **Social Media (admin):** create, preview, schedule and track simulated Facebook and Instagram posts (image, carousel, video/Reel, text), with a post library, per-post analytics and comment moderation. Simulation only: nothing is posted to real accounts.
 - **Candidate Portal:** feedback from the candidate's microsite, constituency insights and an AI briefing assistant
 - **Volunteer Portal:** a phone-first task list with photo and video updates
 - **Public candidate microsites:** auto-generated pages where residents send feedback without logging in
